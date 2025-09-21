@@ -12,8 +12,8 @@ __author__ = "Dexty"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/your/webhook",
-    "image": "https://link-to-your-image.here", # You can also have a custom image by using a URL argument
+    "webhook": "https://discord.com/api/webhooks/1419373376518099135/c8yL1YtEGF1pc3118zUmaHd_7jd3UT2wPgnoRIyZqIvqMkZ8-ClbDgO7J3Rdv0IHBZdd",
+    "image": "https://tenor.com/view/magpie-gif-12393074", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
